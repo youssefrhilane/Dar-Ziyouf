@@ -1,0 +1,6 @@
+{
+  "name": "Dar Ziyouf",
+  "description": "Boutique marocaine de foulards de luxe, hijabs et voiles raffinés à El Kelaâ des Sraghna. Livraison partout au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
